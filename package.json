@@ -1,0 +1,23 @@
+{
+  "name": "only-ts",
+  "version": "1.0.0",
+  "description": "Template for TypeScript projects",
+  "main": "dist/app.js",
+  "scripts": {
+    "start": "node dist/app.js",
+    "compile": "tsc -b",
+    "compile:watch": "tsc -b --watch",
+    "test": "jest",
+    "check-updates": "ncu -u"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "npm-check-updates": "^16.7.10",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.9.3"
+  }
+}
